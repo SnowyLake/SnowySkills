@@ -1,0 +1,4 @@
+interface:
+  display_name: "Whydoit"
+  short_description: "在编码与审阅中按统一契约维护与清理代码内 WHY 决策注释"
+  default_prompt: "使用 $whydoit 遵循代码内 WHY 决策注释的写入门槛, 格式与同步清理规则."

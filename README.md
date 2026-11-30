@@ -7,6 +7,7 @@ Language: English | [中文](README.zh-CN.md)
 - [Overview](#overview)
 - [Available Skills](#available-skills)
   - [engineering-review](#engineering-review)
+  - [whydoit](#whydoit)
   - [checkpoint](#checkpoint)
   - [cursor-cli](#cursor-cli)
   - [grok-cli](#grok-cli)
@@ -27,6 +28,12 @@ Each skill lives under `<skill-name>/` at the repository root as a self-containe
 ### [engineering-review](engineering-review/SKILL.md)
 
 Review cumulative changes for the current task or a specified file, module, system, or whole project. Give equal attention to correctness, performance and resource costs, and unnecessary, redundant, or overly complex code; use other relevant skills when helpful without changing the requested scope or authorization.
+
+### [whydoit](whydoit/SKILL.md)
+
+- Description: Inline `WHY:` decision comment skill family for recording non-obvious design trade-offs, explicit non-goals, and implicit invariants in code, updating from session decisions, listing by scope, and auditing stale comments.
+- Skills: `whydoit`, `whydoit-update`, `whydoit-list`, `whydoit-audit` (`whydoit-update`, `whydoit-list`, and `whydoit-audit` depend on `whydoit` as the shared contract).
+- Agent scope: All agents.
 
 ### [checkpoint](checkpoint-save/README.md)
 
@@ -95,6 +102,10 @@ SnowyAgentSkills/
 |   |-- agents/
 |   `-- references/
 |-- engineering-review/
+|-- whydoit/
+|-- whydoit-update/
+|-- whydoit-list/
+|-- whydoit-audit/
 |-- checkpoint-read/
 |-- cursor-cli/
 |-- grok-cli/

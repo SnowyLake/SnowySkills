@@ -1,0 +1,4 @@
+interface:
+  display_name: "Whydoit List"
+  short_description: "快速收集并汇总指定范围内的 WHY 决策注释 (严格只读)"
+  default_prompt: "使用 $whydoit-list 快速收集并按文件或模块汇总指定范围内的全部 WHY 决策注释."

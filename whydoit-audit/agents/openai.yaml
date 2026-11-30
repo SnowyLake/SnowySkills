@@ -1,0 +1,4 @@
+interface:
+  display_name: "Whydoit Audit"
+  short_description: "对照现行代码审计指定范围的存量 WHY 决策注释, 识别过期, 冲突或冗余条目"
+  default_prompt: "使用 $whydoit-audit 对照现行代码审计指定范围内的 WHY 决策注释, 报告过期, 冲突或冗余条目."

@@ -7,6 +7,7 @@
 - [概览](#概览)
 - [可用 Skills](#可用-skills)
   - [engineering-review](#engineering-review)
+  - [whydoit](#whydoit)
   - [checkpoint](#checkpoint)
   - [cursor-cli](#cursor-cli)
   - [grok-cli](#grok-cli)
@@ -27,6 +28,12 @@ SnowyAgentSkills 是一个可复用 agent skills 集合仓库.
 ### [engineering-review](engineering-review/SKILL.md)
 
 审阅当前任务累计改动或指定文件、模块、系统乃至整个项目, 同等重视逻辑正确性、性能与资源开销, 以及无用、冗余、过度复杂实现. 按需使用其他相关 skill, 保持用户指定的范围与操作授权.
+
+### [whydoit](whydoit/SKILL.md)
+
+- 简介: 代码内 `WHY:` 决策注释 skill family, 用于在编码与审阅中维护代码无法自明的取舍, 显式排除和隐含不变量, 整理会话决策, 快速收集清单并审计清理过期注释.
+- Skills: `whydoit`, `whydoit-update`, `whydoit-list`, `whydoit-audit` (`whydoit-update`, `whydoit-list` 和 `whydoit-audit` 依赖 `whydoit` 作为共享契约).
+- 适用范围: All agents.
 
 ### [checkpoint](checkpoint-save/README.zh-CN.md)
 
@@ -95,6 +102,10 @@ SnowyAgentSkills/
 |   |-- agents/
 |   `-- references/
 |-- engineering-review/
+|-- whydoit/
+|-- whydoit-update/
+|-- whydoit-list/
+|-- whydoit-audit/
 |-- checkpoint-read/
 |-- cursor-cli/
 |-- grok-cli/

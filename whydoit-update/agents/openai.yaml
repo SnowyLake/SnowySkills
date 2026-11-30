@@ -1,0 +1,4 @@
+interface:
+  display_name: "Whydoit Update"
+  short_description: "整理当前会话的关键决策, 补录, 更新或清理受影响代码中的 WHY 注释"
+  default_prompt: "使用 $whydoit-update 回顾当前会话的决策与改动, 整理需要新增, 更新或删除的代码内 WHY 注释."
